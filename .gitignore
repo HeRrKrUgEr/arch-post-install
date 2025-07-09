@@ -1,0 +1,28 @@
+# Logs
+*.log
+install.log
+
+# Backup files
+*.bak
+*.swp
+*.swo
+*~
+
+# Temporary files
+.tmp/
+tmp/
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Custom scripts (optional - remove if you want to track them)
+custom-scripts/
+
+# Personal configuration
+personal-tools.sh
